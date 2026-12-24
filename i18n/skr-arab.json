@@ -1,10 +1,17 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
+	"configmanager-admintool-label": "ترتیب مینیجر",
+	"action-configmanager-viewspecialpage": "خاص صفحہ \"{{int:configmanager}}\" ݙیکھو",
+	"configmanager": "ترتیب مینیجر",
+	"configmanager-desc": "منتظماں کوں ہک خاص صفحے توں ساری وکی ترتیب ݙیوݨ دا موقع ݙیندی ہے",
+	"configmanager-discardchanges": "تبدیلیاں چھوڑو؟",
 	"configmanager-noentry": "کوئی اندراج کائنی لبھا",
 	"apihelp-configmanager-tasks-summary": "کمّاں کوں منیج کرو",
-	"apihelp-configmanager-store-summary": "ذخیریاں کوں منیج کرو"
+	"apihelp-configmanager-store-summary": "ذخیریاں کوں منیج کرو",
+	"right-configmanager-viewspecialpage": "خاص صفحے [[Special:ConfigManager]] تئیں رسائی"
 }
